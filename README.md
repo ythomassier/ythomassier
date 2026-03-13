@@ -23,6 +23,7 @@ Executive IT & Cybersecurity Director focused on governance, risk, and complianc
 
 - 🔭 Working on: Club PCSo's PQC Tests
 - 🌍 Languages: Python, Javascript, C, HTML
+- 💬 Ask me about Cryptograpy, Digital Signatures, eIDAS and Cybersecurity standards
 - 📫 How to reach me: yannick.thomassier@certinomis.fr
 
 ## Get in Touch 📬
