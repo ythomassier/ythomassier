@@ -29,6 +29,6 @@ Executive IT & Cybersecurity Director focused on governance, risk, and complianc
 
 ## Get in Touch 📬
 
-- **[LinkedIn]** (www.linkedin.com/in/yannick-t-81635420)
+- **[LinkedIn]** www.linkedin.com/in/yannick-t-81635420
 
 
