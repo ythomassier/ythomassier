@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 # Hi there, I'm Yannick ! 👋
 
-![Banner Image](https://www.certinomis.fr/)
+![Banner Image](https://www.certinomis.fr/images/certinomis.svg)
 
 ## About Me 🚀
 
