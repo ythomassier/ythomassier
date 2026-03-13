@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 # Hi there, I'm Yannick ! 👋
 
-![Banner Image](your_banner_image_url_here)
+![Banner Image](https://www.certinomis.fr/)
 
 ## About Me 🚀
 
@@ -29,6 +29,6 @@ Executive IT & Cybersecurity Director focused on governance, risk, and complianc
 
 ## Get in Touch 📬
 
-- **[LinkedIn]** https://www.linkedin.com/in/yannick-t-81635420/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BtnWc6JqVT5CX39nE%2BGJrZg%3D%3D
+- **[LinkedIn]** (https://www.linkedin.com/in/yannick-t-81635420/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BtnWc6JqVT5CX39nE%2BGJrZg%3D%3D)
 
 
